@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Case Documents</title></head>
+<body>
+<header><div><small>HUMAN SERVICES · DEMO</small><h1>Case Documents</h1></div><label>View as <select id="role"><option value="worker">Case worker</option><option value="supervisor">Supervisor</option></select></label></header>
+<main>
+  <section aria-labelledby="cases-title"><h2 id="cases-title">Cases</h2><p>Select a case to view its notices and letters.</p><div id="grid"></div></section>
+  <section id="case-panel" hidden aria-labelledby="case-title"><h2 id="case-title"></h2><p id="case-details"></p>
+    <form id="new-document"><label>Template <select id="template"></select></label><button class="primary">New Document</button></form>
+    <ul id="documents" aria-label="Case documents"></ul>
+  </section>
+  <section id="workspace" hidden aria-labelledby="document-title"><h2 id="document-title"></h2><p id="document-stage"></p>
+    <div class="actions" id="actions">
+      <button id="save" class="primary">Save</button><button id="cancel">Cancel</button><button id="send">Send for Review</button>
+      <button id="previous">Previous Change</button><button id="next">Next Change</button><button id="accept">Accept Change</button><button id="reject">Reject Change</button><button id="approve" class="primary">Approve</button>
+      <button id="docx">Download DOCX</button><button id="pdf">Download PDF</button><button id="print">Print</button>
+    </div>
+    <p id="revision-info" aria-live="polite"></p><div id="editor"></div>
+  </section>
+  <p id="status" role="status"></p>
+</main>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

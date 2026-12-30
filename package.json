@@ -1,0 +1,19 @@
+{
+  "name": "case-document-workflow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@syncfusion/ej2-documenteditor": "*",
+    "@syncfusion/ej2-grids": "*",
+    "@syncfusion/ej2-material3-theme": "*",
+    "jspdf": "4.2.1"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}
